@@ -1,0 +1,86 @@
+HOME PAGE – home.html
+<!DOCTYPE html>
+<html>
+<head> 
+<title>Movie Showcase</title> 
+</head>
+<body> 
+<h1> Movie Showcase</h1>
+<p>Explore movies by category</p>
+<hr> 
+<h3>Categories</h3>
+<a href="horror.html">Horror Movies</a> <br><br>
+<a href="romantic.html">Romantic Comedy Movies</a><br><br>
+<a href=”action.html”>Action Movies</a><br> 
+</body>
+</html> 
+HORROR MOVIE LIST – horror.html 
+<!DOCTYPE html>
+<html>
+<head> 
+ <title>Horror Movies</title>
+</head>
+<body> 
+<h1>Horror Movies</h1>
+<a href="home.html">⬅ Back to Home</a> 
+<hr> 
+<h2>The Conjuring</h2>
+<p><b>Genre:</b> Horror</p>
+<p><b>Description:</b> Paranormal investigators help a haunted family.</p> <hr> 
+<h2>Annabelle</h2>
+<p><b>Genre:</b> Horror</p>
+<p><b>Description:</b> A possessed doll spreads terror.</p> 
+<hr> 
+<h2>IT</h2>
+<p><b>Genre:</b> Horror</p>
+<p><b>Description:</b> A mysterious clown haunts a small town.</p> 
+</body>
+</html> 
+ 
+ROMANTIC COMEDY MOVIES – romantic.html 
+<!DOCTYPE html>
+<html>
+<head> 
+<title>Romantic Comedy Movies</title> 
+</head>
+<body> 
+<h1> Romantic Comedy Movies</h1>
+<a href="home.html">⬅ Back to Home</a> 
+<hr> 
+<h2>Love Today</h2>
+<p><b>Genre:</b> Romantic Comedy</p>
+<p><b>Description:</b> A fun love story with modern relationships.</p> 
+<hr> 
+<h2>OK Kanmani</h2>
+<p><b>Genre:</b> Romantic Comedy</p>
+<p><b>Description:</b> Love blossoms between two independent youngsters.</p> 
+<hr> 
+<h2>Jaane Tu Ya Jaane Na</h2>
+<p><b>Genre:</b> Romantic Comedy</p>
+<p><b>Description:</b> Friendship turning into love.</p> 
+</body>
+</html> 
+ 
+ACTION THRILLER MOVIES – action.html 
+<!DOCTYPE html>
+<html>
+<head> 
+<title>Action Thriller Movies</title> 
+</head>
+<body> 
+<h1> Action Thriller Movies</h1>
+<a href="home.html">⬅ Back to Home</a> 
+<hr> 
+<h2>Vikram</h2>
+<p><b>Genre:</b> Action Thriller</p>
+<p><b>Description:</b> A black-ops officer returns to stop a powerful drug cartel.</p> 
+<hr> 
+<h2>Kaithi</h2>
+<p><b>Genre:</b> Action Thriller</p>
+<p><b>Description:</b> A prisoner fights against criminals to save police officers.</p> 
+<hr> 
+<h2>Mission Impossible</h2>
+<p><b>Genre:</b> Action Thriller</p>
+<p><b>Description:</b> A spy team performs high-risk missions across the world.</p> 
+</body>
+</html> 
